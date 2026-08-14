@@ -1,0 +1,6 @@
+*.keras
+*.zip
+*.data-00000-of-*
+*.index
+__pycache__/
+.ipynb_checkpoints/
